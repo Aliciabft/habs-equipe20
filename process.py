@@ -4,7 +4,7 @@
 recognise their type in unseen participants (Q1), and are they linked to the body's
 reaction (skin conductance) and to self-rated arousal (Q2)?
 
-This runs the same code as Notebook/Team_20_project_EN.ipynb (see team20_pipeline.py).
+This runs the same code as Team_20_project_EN.ipynb (see team20_pipeline.py).
 Because the platform job is limited in time, the default run uses all calibration blocks
 (full Q1) and a fixed random sample of video recordings (Q2). The full numbers on all 596
 video recordings are in the notebook. Change the sample with environment variables:

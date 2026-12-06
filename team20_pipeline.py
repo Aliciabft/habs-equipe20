@@ -1,4 +1,4 @@
-"""Team 20 pipeline, generated from Notebook/Team_20_project_EN.ipynb (same code, same order).
+"""Team 20 pipeline, generated from Team_20_project_EN.ipynb (same code, same order).
 
 Differences with the notebook, only so that it runs without a screen on the HABS platform:
   * figures are saved as PNG in FIG_DIR instead of shown; tables are printed and saved as CSV;
@@ -6,7 +6,7 @@ Differences with the notebook, only so that it runs without a screen on the HABS
     downloaded from Hugging Face as in the notebook;
   * MAX_CALIBRATION / MAX_VIDEO (environment) keep a fixed random subset of recordings so that
     the job fits in the platform time limit; 0 = all recordings (the notebook's full run).
-Do not edit by hand: rerun tools/make_pipeline.py after changing the notebook.
+Do not edit by hand: rerun make_pipeline.py after changing the notebook.
 """
 import os as _os
 from pathlib import Path as _Path

@@ -1,5 +1,5 @@
 import ast, nbformat, re
-nb = nbformat.read("Notebook/Team_20_project_EN.ipynb", as_version=4)
+nb = nbformat.read("Team_20_project_EN.ipynb", as_version=4)
 cells = [c.source for c in nb.cells if c.cell_type == "code"]
 out = []
 for i, src in enumerate(cells):
@@ -34,7 +34,7 @@ old_dl = "def download(path):\n"
 assert old_dl in body
 body = body.replace(old_dl, "def download(path):\n    if LOCAL_CURATED is not None and (LOCAL_CURATED.parent / path).exists():\n        return LOCAL_CURATED.parent / path\n", 1)
 
-header = '''"""Team 20 pipeline, generated from Notebook/Team_20_project_EN.ipynb (same code, same order).
+header = '''"""Team 20 pipeline, generated from Team_20_project_EN.ipynb (same code, same order).
 
 Differences with the notebook, only so that it runs without a screen on the HABS platform:
   * figures are saved as PNG in FIG_DIR instead of shown; tables are printed and saved as CSV;
@@ -42,7 +42,7 @@ Differences with the notebook, only so that it runs without a screen on the HABS
     downloaded from Hugging Face as in the notebook;
   * MAX_CALIBRATION / MAX_VIDEO (environment) keep a fixed random subset of recordings so that
     the job fits in the platform time limit; 0 = all recordings (the notebook's full run).
-Do not edit by hand: rerun tools/make_pipeline.py after changing the notebook.
+Do not edit by hand: rerun make_pipeline.py after changing the notebook.
 """
 import os as _os
 from pathlib import Path as _Path
