@@ -1,13 +1,10 @@
-# Your dependencies. These are installed into the container your job runs in.
-# Pin versions, or a rebuild can change them under you.
-#
-# mne reads the BDF files; pandas and scipy are what the example uses. pyedflib
-# is what starting_notebooks/bdf_loader.py needs, if you copy it in here.
-#
-# Don't add habs-hack here: the platform runs your code itself, and the CLI is
-# installed separately by the workflow.
+# versions used to produce the results in Team_20_project_EN.ipynb
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
 mne==1.13.2
-pyedflib==0.1.42
-numpy==2.4.6
-pandas==3.0.1
-scipy==1.17.1
+matplotlib==3.11.2
+joblib==1.6.0
+huggingface_hub==2.6.0
+jupyter
